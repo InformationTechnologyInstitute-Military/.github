@@ -8,9 +8,9 @@
           <td>
             <b><font>Computing Foundation Workshops</font></b><br>
             <font>
-              &nbsp;• OS Fundamentals workshop</a><br>
-              &nbsp;• Network Fundamentals workshop<br>
-              &nbsp;• Introduction to Software Testing workshop<br>
+              &nbsp;• <a href="https://github.com/InformationTechnologyInstitute-Military/ComputingFoundationWorkshops/tree/main/os">OS Fundamentals workshop</a><br>
+              &nbsp;• <a href="https://github.com/InformationTechnologyInstitute-Military/ComputingFoundationWorkshops/tree/main/networking">Network Fundamentals workshop</a><br>
+              &nbsp;• <a href="https://github.com/InformationTechnologyInstitute-Military/ComputingFoundationWorkshops/tree/main/software-testing">Introduction to Software Testing workshop</a><br>
               &nbsp;• Agile Workshop
             </font>
           </td>
