@@ -1,7 +1,7 @@
 
 ## Industry Partners
 
-<center>
+<div align="center">
   <a href="https://www.vodafone.com" target="_blank">
     <img src="./imgs/Vodafone_Logo.svg" height="55">
   </a>
@@ -21,7 +21,11 @@
   <a href="https://www.eand.com.eg/" target="_blank">
     <img src="./imgs/Eand_Logo_EN.svg" height="60">
   </a>
-</center>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://yaoota.com/" target="_blank">
+    <img src="./imgs/Yaoota_Logo.png" height="55">
+  </a>
+</div>
 
 ## Overall Journey Learning outline
 
