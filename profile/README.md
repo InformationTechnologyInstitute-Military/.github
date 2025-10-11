@@ -1,7 +1,7 @@
+<div align="center">
 
 ## Industry Partners
 
-<div align="center">
   <a href="https://www.vodafone.com" target="_blank">
     <img src="./imgs/Vodafone_Logo.svg" height="55">
   </a>
@@ -39,9 +39,9 @@
           <td>
             <b><font>Computing Foundation Workshops</font></b><br>
             <font>
-              &nbsp;• <a href="https://github.com/InformationTechnologyInstitute-Military/ComputingFoundationWorkshops/tree/main/os">OS Fundamentals workshop</a><br>
-              &nbsp;• <a href="https://github.com/InformationTechnologyInstitute-Military/ComputingFoundationWorkshops/tree/main/networking">Network Fundamentals workshop</a><br>
-              &nbsp;• <a href="https://github.com/InformationTechnologyInstitute-Military/ComputingFoundationWorkshops/tree/main/software-testing">Introduction to Software Testing workshop</a><br>
+              &nbsp;• <a href="https://github.com/InformationTechnologyInstitute-Military/ComputingFoundationWorkshops/tree/master/os">OS Fundamentals workshop</a><br>
+              &nbsp;• <a href="https://github.com/InformationTechnologyInstitute-Military/ComputingFoundationWorkshops/tree/master/networking">Network Fundamentals workshop</a><br>
+              &nbsp;• <a href="https://github.com/InformationTechnologyInstitute-Military/ComputingFoundationWorkshops/tree/master/software-testing">Introduction to Software Testing workshop</a><br>
               &nbsp;• Agile Workshop
             </font>
           </td>
@@ -55,6 +55,7 @@
               &nbsp;• Red Hat System Administration I<br>
               &nbsp;• Version Control Systems<br>
               &nbsp;• Bash Shell Scripting<br>
+              &nbsp;• <a href="https://github.com/InformationTechnologyInstitute-Military/DevOps/tree/master/aws">Amazon Web Services (AWS)</a><br>
               &nbsp;• Introduction to Docker
             </font>
           </td>
