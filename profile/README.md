@@ -1,3 +1,30 @@
+
+## Industry Partners
+
+<center>
+  <a href="https://www.vodafone.com" target="_blank">
+    <img src="./imgs/Vodafone_Logo.svg" height="55">
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.orange.eg/" target="_blank">
+    <img src="./imgs/Orange_logo.svg" height="55">
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.ibm.com" target="_blank">
+    <img src="./imgs/IBM_logo.svg" height="50">
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.valeo.com/en/egypt/" target="_blank">
+    <img src="./imgs/Valeo_Logo.svg" height="55">
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.eand.com.eg/" target="_blank">
+    <img src="./imgs/Eand_Logo_EN.svg" height="60">
+  </a>
+</center>
+
+## Overall Journey Learning outline
+
 <table>
   <tr>
     <!-- Left Column -->
